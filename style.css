@@ -44,6 +44,9 @@ body {
   height: 34px;
   border-radius: 8px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .usuario-area {
@@ -86,6 +89,17 @@ body {
   height: 38px;
   border-radius: 8px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-sino img,
+.btn-perfil img {
+  width: 16px;
+  height: 16px;
+  display: block;
+  filter: brightness(0) invert(1);
 }
 
 .busca-menu {
@@ -936,6 +950,13 @@ td {
   display: none;
 }
 
+.menu-mobile img {
+  width: 22px;
+  height: 22px;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
 @media (max-width: 768px) {
   .sidebar {
     display: none;
@@ -1062,7 +1083,7 @@ td {
     width: 100%;
   }
 
-.menu-mobile {
+  .menu-mobile {
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -1085,11 +1106,5 @@ td {
     display: flex;
     align-items: center;
     justify-content: center;
-  }
-
-  .menu-mobile img {
-    width: 22px;
-    height: 22px;
-    filter: brightness(0) invert(1);
   }
 }
