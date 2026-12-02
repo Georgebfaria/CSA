@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUAP - Nova Solicitação de Retirada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-topo">
+      <span class="logo-suap">Suap</span>
+      <button type="button" class="btn-sino">&#128276;</button>
+    </div>
+
+    <div class="usuario-area">
+      <div class="usuario-pill">
+        <div class="avatar-pequeno">GO</div>
+        <span>Gabriel Oliveira</span>
+      </div>
+      <button type="button" class="btn-perfil">&#128100;</button>
+    </div>
+
+    <div class="busca-menu">
+      <input type="text" placeholder="Buscar Menu">
+    </div>
+
+    <nav>
+      <ul class="menu-lista">
+        <li><a href="index.html"><span class="icone-verde">&#9632;</span> Início</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Documentos/Processos</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Ensino</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Pesquisa</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Extensão</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Tec. da Informação</a></li>
+        <li>
+          <a href="#"><span class="icone-verde">&#9632;</span> Atividades Estudantis</a>
+          <ul class="submenu-lista">
+            <li><a href="index.html" class="ativo">Controle e Saída de Aluno</a></li>
+            <li><a href="#">Serviço Social <span>v</span></a></li>
+            <li><a href="#">Agenda de Atendimentos</a></li>
+            <li><a href="#">Saúde <span>v</span></a></li>
+            <li><a href="#">Ações Emergenciais <span>v</span></a></li>
+          </ul>
+        </li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Comunicação Social</a></li>
+        <li><a href="#"><span class="icone-verde">&#9632;</span> Des. Institucional</a></li>
+      </ul>
+    </nav>
+
+    <div class="troca-perfil">
+      <span>Alternar Visão</span>
+      <a href="index.html">Visão Responsável</a>
+      <a href="cgae.html">Visão CGAE</a>
+      <a href="recepcao.html">Visão Recepção</a>
+      <a href="index.html" class="sair-link">Sair</a>
+    </div>
+  </aside>
+
+  <main class="conteudo-principal">
+    <div class="barra-superior">
+      <span class="caminho-pagina">Início &gt; Controle e Saída de Alunos</span>
+      <a href="index.html" class="btn-voltar">&lt; Voltar</a>
+    </div>
+
+    <h1 class="titulo-pagina">CSA - Controle e Saída de Alunos</h1>
+
+    <section class="card-branco card-aluno-horizontal">
+      <div class="avatar-grande">JS</div>
+      <div class="dados-aluno">
+        <h2>João Silva</h2>
+        <ul class="lista-info">
+          <li>Curso: Técnico em Informática</li>
+          <li>Turma: 2° Ano</li>
+          <li>Matrícula: 2024101234</li>
+        </ul>
+      </div>
+    </section>
+
+    <form class="form-box">
+      <h2>Informações da Retirada</h2>
+
+      <div class="linha-inputs">
+        <div class="campo-form">
+          <label for="data-retirada">Data da Retirada <span class="obrigatorio">*</span></label>
+          <input type="date" id="data-retirada">
+        </div>
+
+        <div class="campo-form">
+          <label for="hora-retirada">Horário da Retirada <span class="obrigatorio">*</span></label>
+          <input type="time" id="hora-retirada">
+        </div>
+      </div>
+
+      <div class="campo-form">
+        <label for="motivo-retirada">Motivo da Retirada <span class="obrigatorio">*</span></label>
+        <textarea id="motivo-retirada" placeholder="Descreva o motivo da retirada..."></textarea>
+      </div>
+
+      <div class="caixa-emergencial">
+        <label class="check-linha">
+          <input type="checkbox">
+          Solicitação emergencial?
+        </label>
+        <p>Solicitações com menos de 12 horas de antecedência são consideradas emergenciais.</p>
+      </div>
+
+      <div class="campo-form">
+        <label for="anexo">Anexar documento (opcional / justificativa)</label>
+        <div class="area-upload">
+          <strong>Clique para selecionar um arquivo</strong>
+          <span>Formatos aceitos: PDF, JPG, PNG (Máx. 5MB)</span>
+          <input type="file" id="anexo">
+        </div>
+      </div>
+
+      <div class="linha-envio">
+        <a href="acompanhamento.html" class="btn-enviar-form">Enviar Solicitação</a>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
